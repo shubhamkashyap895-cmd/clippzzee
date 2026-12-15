@@ -1,0 +1,5 @@
+PySide6>=6.6
+faster-whisper>=1.1
+yt-dlp
+opencv-python-headless<5
+numpy
